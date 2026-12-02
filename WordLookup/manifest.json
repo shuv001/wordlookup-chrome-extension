@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "WordLookup - Advanced English Dictionary",
+  "version": "2.0.0",
+  "description": "An advanced English dictionary with definitions, synonyms, antonyms, and pronunciation.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.dictionaryapi.com/*",
+    "https://media.merriam-webster.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "content.css"
+      ],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ]
+    }
+  ],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
+}

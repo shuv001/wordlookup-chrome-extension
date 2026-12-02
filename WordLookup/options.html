@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WordLookup Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="settings">
+    <header>
+      <p class="eyebrow">WORDLOOKUP 2.0</p>
+      <h1>API configuration</h1>
+      <p class="intro">Add your own Merriam-Webster API keys to enable dictionary and thesaurus lookups.</p>
+    </header>
+
+    <form id="settings-form">
+      <label for="dictionary-key">Collegiate Dictionary API key</label>
+      <input id="dictionary-key" name="dictionaryApiKey" type="password"
+        autocomplete="off" spellcheck="false" placeholder="Paste your Dictionary API key" required>
+
+      <label for="thesaurus-key">Collegiate Thesaurus API key</label>
+      <input id="thesaurus-key" name="thesaurusApiKey" type="password"
+        autocomplete="off" spellcheck="false" placeholder="Paste your Thesaurus API key">
+
+      <p class="hint">The Dictionary key is required. The Thesaurus key is optional; without it, definitions still work but synonyms and antonyms will be unavailable.</p>
+
+      <div class="actions">
+        <button type="submit">Save settings</button>
+        <button type="button" id="clear-button" class="secondary">Clear keys</button>
+      </div>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+
+    <section class="notice">
+      <h2>About your keys</h2>
+      <p>Keys are stored in this browser profile using Chrome's local extension storage. They are not included in the GitHub repository. Do not share your keys or paste them into public issues.</p>
+    </section>
+
+    <footer>WordLookup is an independent project and is not affiliated with Merriam-Webster.</footer>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>
