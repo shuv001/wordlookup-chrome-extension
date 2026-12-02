@@ -24,17 +24,19 @@ const CONFIG = {
 
 // API credentials are supplied by each user through the extension options page.
 // Never hardcode personal API keys in source code or commit them to Git.
-async function getApiKeys() {
-  const stored = await chrome.storage.local.get([
-    "dictionaryApiKey",
-    "thesaurusApiKey"
-  ]);
 
-  return {
-    dictionaryKey: (stored.dictionaryApiKey || "").trim(),
-    thesaurusKey: (stored.thesaurusApiKey || "").trim()
-  };
+async function getApiKeys() {
+    const stored = await chrome.storage.local.get([
+        "dictionaryApiKey",
+        "thesaurusApiKey"
+    ]);
+
+    return {
+        dictionaryKey: (stored.dictionaryApiKey || "").trim(),
+        thesaurusKey: (stored.thesaurusApiKey || "").trim()
+    };
 }
+
 
 
 // ------------------------------------------------------
