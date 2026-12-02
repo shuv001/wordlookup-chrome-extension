@@ -16,20 +16,18 @@ An advanced English dictionary and thesaurus Chrome extension. Double-click an E
 - **Caching and request handling:** Includes in-memory caching, input validation, and request timeouts.
 - **User-provided API keys:** Each user configures their own credentials. No API keys are committed to this repository.
 
-## Preview
 
-Add screenshots or a short GIF here after capturing the extension in Chrome.
+## Screenshots
 
-```text
-WordLookup/
-├── background.js
-├── content.css
-├── content.js
-├── manifest.json
-├── options.html
-├── options.css
-└── options.js
-```
+### Word Lookup
+![Word Lookup](docs/screenshots/lookup.png)
+
+### API Error
+![Pronunciation](docs/screenshots/error.png)
+
+### API Configuration
+![Settings Page](docs/screenshots/settings.png)
+
 
 ## Requirements
 
